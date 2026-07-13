@@ -1,0 +1,10 @@
+# Minimal local Supabase CLI config for NyumbaFind migrations.
+project_id = "nyumba-find"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+major_version = 15
